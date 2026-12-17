@@ -1,13 +1,13 @@
 {
-  "snapshot": "2026-11-07",
-  "totalMergedPRs": 216,
-  "projects": 115,
+  "snapshot": "2026-12-16",
+  "totalMergedPRs": 246,
+  "projects": 127,
   "query": "is:pr is:merged author:snowyukitty is:public",
   "excludedPersonalPRs": 10,
   "repositories": [
     {
       "repository": "remotion-dev/remotion",
-      "stars": 71367,
+      "stars": 79865,
       "mergedPRs": 1,
       "iconKind": "project-icon",
       "iconSource": "https://remotion.dev/img/favicon.png",
@@ -21,8 +21,23 @@
       ]
     },
     {
+      "repository": "phaserjs/phaser",
+      "stars": 41078,
+      "mergedPRs": 1,
+      "iconKind": "owner-avatar",
+      "iconSource": "https://avatars.githubusercontent.com/u/54856938?v=4&s=128",
+      "prs": [
+        {
+          "number": 7395,
+          "url": "https://github.com/phaserjs/phaser/pull/7395",
+          "title": "Fix elapsed delta accumulation with an FPS limit",
+          "merged_at": "2026-12-01T18:18:03Z"
+        }
+      ]
+    },
+    {
       "repository": "xyflow/xyflow",
-      "stars": 38926,
+      "stars": 39416,
       "mergedPRs": 1,
       "iconKind": "project-icon",
       "iconSource": "https://xyflow.com/apple-icon.png?apple-icon.0mezx-uq2vyhw.png",
@@ -37,7 +52,7 @@
     },
     {
       "repository": "dgtlmoon/changedetection.io",
-      "stars": 35600,
+      "stars": 36472,
       "mergedPRs": 4,
       "iconKind": "project-icon",
       "iconSource": "https://changedetection.io/themes/cdio/assets/images/favicons/apple-touch-icon.png",
@@ -70,7 +85,7 @@
     },
     {
       "repository": "raysan5/raylib",
-      "stars": 35570,
+      "stars": 36010,
       "mergedPRs": 1,
       "iconKind": "project-icon",
       "iconSource": "https://www.raylib.com/favicon.ico",
@@ -85,7 +100,7 @@
     },
     {
       "repository": "nicolargo/glances",
-      "stars": 33908,
+      "stars": 34116,
       "mergedPRs": 1,
       "iconKind": "project-icon",
       "iconSource": "https://nicolargo.github.io/glances/favicon.ico",
@@ -100,7 +115,7 @@
     },
     {
       "repository": "4ian/GDevelop",
-      "stars": 28525,
+      "stars": 30133,
       "mergedPRs": 1,
       "iconKind": "project-icon",
       "iconSource": "https://gdevelop.io/favicons/apple-touch-icon.png",
@@ -115,7 +130,7 @@
     },
     {
       "repository": "Automattic/mongoose",
-      "stars": 27451,
+      "stars": 27443,
       "mergedPRs": 1,
       "iconKind": "project-icon",
       "iconSource": "https://mongoosejs.com/docs/images/favicon/apple-icon-57x57.png",
@@ -130,7 +145,7 @@
     },
     {
       "repository": "go-playground/validator",
-      "stars": 20219,
+      "stars": 20249,
       "mergedPRs": 1,
       "iconKind": "project-icon",
       "iconSource": "https://raw.githubusercontent.com/go-playground/validator/master/logo.png",
@@ -145,7 +160,7 @@
     },
     {
       "repository": "lidge-jun/opencodex",
-      "stars": 18270,
+      "stars": 19104,
       "mergedPRs": 6,
       "iconKind": "project-icon",
       "iconSource": "https://opencodex.me/favicon.png",
@@ -190,7 +205,7 @@
     },
     {
       "repository": "OpenRA/OpenRA",
-      "stars": 17742,
+      "stars": 17978,
       "mergedPRs": 1,
       "iconKind": "project-icon",
       "iconSource": "https://www.openra.net/favicon.ico",
@@ -204,8 +219,29 @@
       ]
     },
     {
+      "repository": "ast-grep/ast-grep",
+      "stars": 17109,
+      "mergedPRs": 2,
+      "iconKind": "owner-avatar",
+      "iconSource": "https://avatars.githubusercontent.com/u/114017360?v=4&s=128",
+      "prs": [
+        {
+          "number": 2978,
+          "url": "https://github.com/ast-grep/ast-grep/pull/2978",
+          "title": "feat(cli): load built-in outline rules from project config",
+          "merged_at": "2026-11-16T02:02:55Z"
+        },
+        {
+          "number": 2868,
+          "url": "https://github.com/ast-grep/ast-grep/pull/2868",
+          "title": "fix: match root metavariables against comments",
+          "merged_at": "2026-08-06T13:54:04Z"
+        }
+      ]
+    },
+    {
       "repository": "less/less.js",
-      "stars": 17003,
+      "stars": 16999,
       "mergedPRs": 1,
       "iconKind": "project-icon",
       "iconSource": "https://lesscss.org/public/ico/favicon.ico",
@@ -219,23 +255,8 @@
       ]
     },
     {
-      "repository": "ast-grep/ast-grep",
-      "stars": 16470,
-      "mergedPRs": 1,
-      "iconKind": "owner-avatar",
-      "iconSource": "https://avatars.githubusercontent.com/u/114017360?v=4&s=128",
-      "prs": [
-        {
-          "number": 2868,
-          "url": "https://github.com/ast-grep/ast-grep/pull/2868",
-          "title": "fix: match root metavariables against comments",
-          "merged_at": "2026-08-06T13:54:04Z"
-        }
-      ]
-    },
-    {
       "repository": "Tonejs/Tone.js",
-      "stars": 14890,
+      "stars": 15068,
       "mergedPRs": 1,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/11019186?v=4",
@@ -250,7 +271,7 @@
     },
     {
       "repository": "darrenburns/posting",
-      "stars": 12609,
+      "stars": 12692,
       "mergedPRs": 1,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/5740731?u=714fe0a321629191c59ab823466aab8254299bcc&v=4",
@@ -265,7 +286,7 @@
     },
     {
       "repository": "cloudflare/cloudflare-os",
-      "stars": 11707,
+      "stars": 12028,
       "mergedPRs": 2,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/314135?v=4",
@@ -286,7 +307,7 @@
     },
     {
       "repository": "Immediate-Mode-UI/Nuklear",
-      "stars": 11485,
+      "stars": 11568,
       "mergedPRs": 1,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/58210959?v=4",
@@ -301,7 +322,7 @@
     },
     {
       "repository": "gka/chroma.js",
-      "stars": 10604,
+      "stars": 10629,
       "mergedPRs": 1,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/617518?u=e186ff214549cc8d3aa43bbc2a38799e135dc60a&v=4",
@@ -315,8 +336,23 @@
       ]
     },
     {
+      "repository": "tonyantony300/dashbeam",
+      "stars": 10508,
+      "mergedPRs": 1,
+      "iconKind": "owner-avatar",
+      "iconSource": "https://avatars.githubusercontent.com/u/54979586?u=6c8dbb90b63f56dd79ed569bf61aa9e71145329a&v=4",
+      "prs": [
+        {
+          "number": 311,
+          "url": "https://github.com/tonyantony300/dashbeam/pull/311",
+          "title": "build(linux): add AppImage update information",
+          "merged_at": "2026-10-12T12:27:51Z"
+        }
+      ]
+    },
+    {
       "repository": "lutris/lutris",
-      "stars": 10365,
+      "stars": 10476,
       "mergedPRs": 2,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/5067433?v=4",
@@ -336,23 +372,8 @@
       ]
     },
     {
-      "repository": "tonyantony300/dashbeam",
-      "stars": 10246,
-      "mergedPRs": 1,
-      "iconKind": "owner-avatar",
-      "iconSource": "https://avatars.githubusercontent.com/u/54979586?u=6c8dbb90b63f56dd79ed569bf61aa9e71145329a&v=4",
-      "prs": [
-        {
-          "number": 311,
-          "url": "https://github.com/tonyantony300/dashbeam/pull/311",
-          "title": "build(linux): add AppImage update information",
-          "merged_at": "2026-10-12T12:27:51Z"
-        }
-      ]
-    },
-    {
       "repository": "jonobr1/two.js",
-      "stars": 8699,
+      "stars": 9007,
       "mergedPRs": 1,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/220033?u=e73d59b9671efc4f4878376c3eed6c852ef593a5&v=4",
@@ -367,7 +388,7 @@
     },
     {
       "repository": "isomorphic-git/isomorphic-git",
-      "stars": 8387,
+      "stars": 8415,
       "mergedPRs": 1,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/34904042?v=4",
@@ -382,7 +403,7 @@
     },
     {
       "repository": "ducaale/xh",
-      "stars": 8170,
+      "stars": 8315,
       "mergedPRs": 1,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/16341131?u=c7246ac820e5c348244e4ddfbf359f34b4505b7d&v=4",
@@ -396,8 +417,23 @@
       ]
     },
     {
+      "repository": "PixiEditor/PixiEditor",
+      "stars": 8196,
+      "mergedPRs": 1,
+      "iconKind": "owner-avatar",
+      "iconSource": "https://avatars.githubusercontent.com/u/67740704?v=4&s=128",
+      "prs": [
+        {
+          "number": 1774,
+          "url": "https://github.com/PixiEditor/PixiEditor/pull/1774",
+          "title": "Fix constant Step evaluation and preserve saved graphs",
+          "merged_at": "2026-11-22T11:40:55Z"
+        }
+      ]
+    },
+    {
       "repository": "fontforge/fontforge",
-      "stars": 8062,
+      "stars": 8151,
       "mergedPRs": 1,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/2048660?v=4",
@@ -412,7 +448,7 @@
     },
     {
       "repository": "melonjs/melonJS",
-      "stars": 6440,
+      "stars": 6561,
       "mergedPRs": 6,
       "iconKind": "project-icon",
       "iconSource": "https://raw.githubusercontent.com/melonjs/melonJS/master/media/Favicon/Favicon.png",
@@ -457,7 +493,7 @@
     },
     {
       "repository": "JannisX11/blockbench",
-      "stars": 6169,
+      "stars": 6367,
       "mergedPRs": 1,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/29278436?u=5f8335a81bab7d427e94ec3b949bee8f6b7e122a&v=4",
@@ -471,23 +507,8 @@
       ]
     },
     {
-      "repository": "hacdias/webdav",
-      "stars": 5965,
-      "mergedPRs": 1,
-      "iconKind": "owner-avatar",
-      "iconSource": "https://avatars.githubusercontent.com/u/5447088?u=433e906852c6953d9de3e6b0a69b00c1dbf5d390&v=4",
-      "prs": [
-        {
-          "number": 344,
-          "url": "https://github.com/hacdias/webdav/pull/344",
-          "title": "fix: use slash-separated lock paths on Windows",
-          "merged_at": "2026-07-25T05:15:28Z"
-        }
-      ]
-    },
-    {
       "repository": "maziyarpanahi/openmed",
-      "stars": 5784,
+      "stars": 6251,
       "mergedPRs": 1,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/5762953?u=17070601b919833c70fc8cb61381822fdb987639&v=4",
@@ -501,8 +522,23 @@
       ]
     },
     {
+      "repository": "hacdias/webdav",
+      "stars": 6056,
+      "mergedPRs": 1,
+      "iconKind": "owner-avatar",
+      "iconSource": "https://avatars.githubusercontent.com/u/5447088?u=433e906852c6953d9de3e6b0a69b00c1dbf5d390&v=4",
+      "prs": [
+        {
+          "number": 344,
+          "url": "https://github.com/hacdias/webdav/pull/344",
+          "title": "fix: use slash-separated lock paths on Windows",
+          "merged_at": "2026-07-25T05:15:28Z"
+        }
+      ]
+    },
+    {
       "repository": "kornelski/pngquant",
-      "stars": 5773,
+      "stars": 5793,
       "mergedPRs": 1,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/72159?u=f25bf9f675b806b92a8e5083ce5d0b8f1d7708df&v=4",
@@ -516,8 +552,38 @@
       ]
     },
     {
+      "repository": "vega/vega-lite",
+      "stars": 5587,
+      "mergedPRs": 1,
+      "iconKind": "owner-avatar",
+      "iconSource": "https://avatars.githubusercontent.com/u/11796929?v=4&s=128",
+      "prs": [
+        {
+          "number": 9967,
+          "url": "https://github.com/vega/vega-lite/pull/9967",
+          "title": "docs: demonstrate horizontal stacked areas with quantitative axes",
+          "merged_at": "2026-11-07T10:41:20Z"
+        }
+      ]
+    },
+    {
+      "repository": "agent-of-empires/agent-of-empires",
+      "stars": 5503,
+      "mergedPRs": 1,
+      "iconKind": "owner-avatar",
+      "iconSource": "https://avatars.githubusercontent.com/u/286672960?v=4",
+      "prs": [
+        {
+          "number": 4669,
+          "url": "https://github.com/agent-of-empires/agent-of-empires/pull/4669",
+          "title": "fix(web): keep settings open when dismissing dialogs",
+          "merged_at": "2026-10-19T10:12:22Z"
+        }
+      ]
+    },
+    {
       "repository": "fonttools/fonttools",
-      "stars": 5309,
+      "stars": 5365,
       "mergedPRs": 1,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/20555868?v=4",
@@ -532,7 +598,7 @@
     },
     {
       "repository": "OGRECave/ogre",
-      "stars": 4692,
+      "stars": 4723,
       "mergedPRs": 2,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/16446637?v=4",
@@ -553,7 +619,7 @@
     },
     {
       "repository": "open-legal-products/mike",
-      "stars": 4428,
+      "stars": 4619,
       "mergedPRs": 2,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/297879885?v=4",
@@ -573,8 +639,23 @@
       ]
     },
     {
+      "repository": "DingTalk-Real-AI/dingtalk-workspace-cli",
+      "stars": 4312,
+      "mergedPRs": 1,
+      "iconKind": "owner-avatar",
+      "iconSource": "https://avatars.githubusercontent.com/u/257675475?v=4",
+      "prs": [
+        {
+          "number": 1016,
+          "url": "https://github.com/DingTalk-Real-AI/dingtalk-workspace-cli/pull/1016",
+          "title": "fix(aitable): treat empty final page without records key as normal termination",
+          "merged_at": "2026-09-03T22:25:58Z"
+        }
+      ]
+    },
+    {
       "repository": "open-wanderer/wanderer",
-      "stars": 4057,
+      "stars": 4112,
       "mergedPRs": 2,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/252643751?v=4",
@@ -594,38 +675,8 @@
       ]
     },
     {
-      "repository": "DingTalk-Real-AI/dingtalk-workspace-cli",
-      "stars": 3942,
-      "mergedPRs": 1,
-      "iconKind": "owner-avatar",
-      "iconSource": "https://avatars.githubusercontent.com/u/257675475?v=4",
-      "prs": [
-        {
-          "number": 1016,
-          "url": "https://github.com/DingTalk-Real-AI/dingtalk-workspace-cli/pull/1016",
-          "title": "fix(aitable): treat empty final page without records key as normal termination",
-          "merged_at": "2026-09-03T22:25:58Z"
-        }
-      ]
-    },
-    {
-      "repository": "agent-of-empires/agent-of-empires",
-      "stars": 3668,
-      "mergedPRs": 1,
-      "iconKind": "owner-avatar",
-      "iconSource": "https://avatars.githubusercontent.com/u/286672960?v=4",
-      "prs": [
-        {
-          "number": 4669,
-          "url": "https://github.com/agent-of-empires/agent-of-empires/pull/4669",
-          "title": "fix(web): keep settings open when dismissing dialogs",
-          "merged_at": "2026-10-19T10:12:22Z"
-        }
-      ]
-    },
-    {
       "repository": "SurgeDM/Surge",
-      "stars": 3625,
+      "stars": 3669,
       "mergedPRs": 1,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/255338283?v=4",
@@ -640,7 +691,7 @@
     },
     {
       "repository": "opentk/opentk",
-      "stars": 3548,
+      "stars": 3542,
       "mergedPRs": 1,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/5914736?v=4",
@@ -654,8 +705,23 @@
       ]
     },
     {
+      "repository": "Kometa-Team/Kometa",
+      "stars": 3474,
+      "mergedPRs": 1,
+      "iconKind": "owner-avatar",
+      "iconSource": "https://avatars.githubusercontent.com/u/166754869?v=4&s=128",
+      "prs": [
+        {
+          "number": 3970,
+          "url": "https://github.com/Kometa-Team/Kometa/pull/3970",
+          "title": "Keep rebuilt Jellyfin and Emby smart filters synchronized",
+          "merged_at": "2026-12-01T21:17:29Z"
+        }
+      ]
+    },
+    {
       "repository": "getkin/kin-openapi",
-      "stars": 3322,
+      "stars": 3331,
       "mergedPRs": 3,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/40365715?v=4",
@@ -682,7 +748,7 @@
     },
     {
       "repository": "recp/cglm",
-      "stars": 3045,
+      "stars": 3082,
       "mergedPRs": 1,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/1264894?u=6904d162b8c95647c22060fbe7c279ea7ab09b3b&v=4",
@@ -697,7 +763,7 @@
     },
     {
       "repository": "uiwjs/react-md-editor",
-      "stars": 2936,
+      "stars": 2948,
       "mergedPRs": 1,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/33082374?v=4",
@@ -712,7 +778,7 @@
     },
     {
       "repository": "ValveResourceFormat/ValveResourceFormat",
-      "stars": 2550,
+      "stars": 2641,
       "mergedPRs": 1,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/142305535?v=4",
@@ -727,7 +793,7 @@
     },
     {
       "repository": "RevylAI/greenlight",
-      "stars": 2466,
+      "stars": 2514,
       "mergedPRs": 1,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/137441477?v=4",
@@ -742,7 +808,7 @@
     },
     {
       "repository": "excaliburjs/Excalibur",
-      "stars": 2362,
+      "stars": 2396,
       "mergedPRs": 1,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/6165683?v=4",
@@ -757,7 +823,7 @@
     },
     {
       "repository": "mampfes/hacs_waste_collection_schedule",
-      "stars": 2307,
+      "stars": 2370,
       "mergedPRs": 2,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/375950?v=4",
@@ -778,7 +844,7 @@
     },
     {
       "repository": "HaxeFlixel/flixel",
-      "stars": 2238,
+      "stars": 2243,
       "mergedPRs": 1,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/4309553?v=4",
@@ -793,7 +859,7 @@
     },
     {
       "repository": "pythonarcade/arcade",
-      "stars": 2100,
+      "stars": 2112,
       "mergedPRs": 2,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/39569439?v=4",
@@ -814,7 +880,7 @@
     },
     {
       "repository": "opensheetmusicdisplay/opensheetmusicdisplay",
-      "stars": 2011,
+      "stars": 2053,
       "mergedPRs": 2,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/17125896?v=4",
@@ -835,7 +901,7 @@
     },
     {
       "repository": "carapace-sh/carapace-bin",
-      "stars": 2009,
+      "stars": 2042,
       "mergedPRs": 1,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/160910168?v=4",
@@ -850,7 +916,7 @@
     },
     {
       "repository": "xodus-gaming/xodus",
-      "stars": 1905,
+      "stars": 2032,
       "mergedPRs": 1,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/293230371?v=4",
@@ -864,8 +930,23 @@
       ]
     },
     {
+      "repository": "webbrain-one/webbrain",
+      "stars": 1900,
+      "mergedPRs": 1,
+      "iconKind": "owner-avatar",
+      "iconSource": "https://avatars.githubusercontent.com/u/295484252?u=163e3395cf011ac83c93078607f73a359ee155a3&v=4",
+      "prs": [
+        {
+          "number": 2845,
+          "url": "https://github.com/webbrain-one/webbrain/pull/2845",
+          "title": "feat: render markdown tables in sidepanel and skill previews",
+          "merged_at": "2026-08-18T07:58:02Z"
+        }
+      ]
+    },
+    {
       "repository": "carvel-dev/ytt",
-      "stars": 1888,
+      "stars": 1890,
       "mergedPRs": 1,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/116381947?v=4",
@@ -879,8 +960,23 @@
       ]
     },
     {
+      "repository": "durdraw/durdraw",
+      "stars": 1883,
+      "mergedPRs": 1,
+      "iconKind": "owner-avatar",
+      "iconSource": "https://avatars.githubusercontent.com/u/305736280?v=4&s=128",
+      "prs": [
+        {
+          "number": 154,
+          "url": "https://github.com/durdraw/durdraw/pull/154",
+          "title": "Preserve default colors on first load of 16-color ANSI art",
+          "merged_at": "2026-12-04T23:33:30Z"
+        }
+      ]
+    },
+    {
       "repository": "generative-computing/mellea",
-      "stars": 1850,
+      "stars": 1863,
       "mergedPRs": 1,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/219689266?v=4",
@@ -895,7 +991,7 @@
     },
     {
       "repository": "kaplayjs/kaplay",
-      "stars": 1825,
+      "stars": 1862,
       "mergedPRs": 1,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/91400947?v=4",
@@ -910,7 +1006,7 @@
     },
     {
       "repository": "jline/jline3",
-      "stars": 1811,
+      "stars": 1817,
       "mergedPRs": 1,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/711075?v=4",
@@ -924,23 +1020,8 @@
       ]
     },
     {
-      "repository": "webbrain-one/webbrain",
-      "stars": 1672,
-      "mergedPRs": 1,
-      "iconKind": "owner-avatar",
-      "iconSource": "https://avatars.githubusercontent.com/u/295484252?u=163e3395cf011ac83c93078607f73a359ee155a3&v=4",
-      "prs": [
-        {
-          "number": 2845,
-          "url": "https://github.com/webbrain-one/webbrain/pull/2845",
-          "title": "feat: render markdown tables in sidepanel and skill previews",
-          "merged_at": "2026-08-18T07:58:02Z"
-        }
-      ]
-    },
-    {
       "repository": "LeyckerS/moondownloader",
-      "stars": 1599,
+      "stars": 1617,
       "mergedPRs": 1,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/104737119?u=0e87e2028c491eaa0e827cdd54ba43aaa54cbd4f&v=4",
@@ -950,6 +1031,114 @@
           "url": "https://github.com/LeyckerS/moondownloader/pull/175",
           "title": "fix(download): stop counting the final write buffer twice in bytes_acc",
           "merged_at": "2026-08-24T23:01:55Z"
+        }
+      ]
+    },
+    {
+      "repository": "csound/csound",
+      "stars": 1538,
+      "mergedPRs": 1,
+      "iconKind": "owner-avatar",
+      "iconSource": "https://avatars.githubusercontent.com/u/4031607?v=4&s=128",
+      "prs": [
+        {
+          "number": 3582,
+          "url": "https://github.com/csound/csound/pull/3582",
+          "title": "fix: preserve long UDP console messages",
+          "merged_at": "2026-11-14T09:52:48Z"
+        }
+      ]
+    },
+    {
+      "repository": "DayuanJiang/PecoFence",
+      "stars": 1416,
+      "mergedPRs": 9,
+      "iconKind": "owner-avatar",
+      "iconSource": "https://avatars.githubusercontent.com/u/34411969?u=2e39723139bb0dae3d267fc55e8cbc9e705455be&v=4&s=128",
+      "prs": [
+        {
+          "number": 299,
+          "url": "https://github.com/DayuanJiang/PecoFence/pull/299",
+          "title": "Keep the manual chapter when switching languages",
+          "merged_at": "2026-12-05T05:06:02Z"
+        },
+        {
+          "number": 297,
+          "url": "https://github.com/DayuanJiang/PecoFence/pull/297",
+          "title": "Preserve the website plugin store copy on Windows",
+          "merged_at": "2026-12-05T05:06:17Z"
+        },
+        {
+          "number": 296,
+          "url": "https://github.com/DayuanJiang/PecoFence/pull/296",
+          "title": "Center the website language picker labels",
+          "merged_at": "2026-12-05T05:05:46Z"
+        },
+        {
+          "number": 292,
+          "url": "https://github.com/DayuanJiang/PecoFence/pull/292",
+          "title": "Settings search: ignore keys after dismissing results",
+          "merged_at": "2026-12-05T05:20:41Z"
+        },
+        {
+          "number": 289,
+          "url": "https://github.com/DayuanJiang/PecoFence/pull/289",
+          "title": "Show small and custom fence gaps in Settings",
+          "merged_at": "2026-12-05T05:06:32Z"
+        },
+        {
+          "number": 272,
+          "url": "https://github.com/DayuanJiang/PecoFence/pull/272",
+          "title": "Prevent native resizing during fence roll animations",
+          "merged_at": "2026-11-30T15:10:23Z"
+        },
+        {
+          "number": 271,
+          "url": "https://github.com/DayuanJiang/PecoFence/pull/271",
+          "title": "Hide the idle hint on fully transparent empty fences",
+          "merged_at": "2026-11-30T15:09:53Z"
+        },
+        {
+          "number": 257,
+          "url": "https://github.com/DayuanJiang/PecoFence/pull/257",
+          "title": "Keep keyboard focus with fence after inline item rename (#184)",
+          "merged_at": "2026-11-30T15:10:42Z"
+        },
+        {
+          "number": 216,
+          "url": "https://github.com/DayuanJiang/PecoFence/pull/216",
+          "title": "Add opt-in idle fading for entire fences",
+          "merged_at": "2026-11-14T23:38:27Z"
+        }
+      ]
+    },
+    {
+      "repository": "playcanvas/editor",
+      "stars": 1392,
+      "mergedPRs": 1,
+      "iconKind": "owner-avatar",
+      "iconSource": "https://avatars.githubusercontent.com/u/1030579?v=4&s=128",
+      "prs": [
+        {
+          "number": 2379,
+          "url": "https://github.com/playcanvas/editor/pull/2379",
+          "title": "feat: expose all supported material dithering modes",
+          "merged_at": "2026-11-18T14:39:38Z"
+        }
+      ]
+    },
+    {
+      "repository": "PHPantom-dev/phpantom_lsp",
+      "stars": 1379,
+      "mergedPRs": 1,
+      "iconKind": "owner-avatar",
+      "iconSource": "https://avatars.githubusercontent.com/u/285812083?v=4",
+      "prs": [
+        {
+          "number": 304,
+          "url": "https://github.com/PHPantom-dev/phpantom_lsp/pull/304",
+          "title": "refactor(type-engine): preserve scalar literal types in expression resolution",
+          "merged_at": "2026-08-01T09:22:48Z"
         }
       ]
     },
@@ -969,23 +1158,8 @@
       ]
     },
     {
-      "repository": "PHPantom-dev/phpantom_lsp",
-      "stars": 1282,
-      "mergedPRs": 1,
-      "iconKind": "owner-avatar",
-      "iconSource": "https://avatars.githubusercontent.com/u/285812083?v=4",
-      "prs": [
-        {
-          "number": 304,
-          "url": "https://github.com/PHPantom-dev/phpantom_lsp/pull/304",
-          "title": "refactor(type-engine): preserve scalar literal types in expression resolution",
-          "merged_at": "2026-08-01T09:22:48Z"
-        }
-      ]
-    },
-    {
       "repository": "libtcod/libtcod",
-      "stars": 1241,
+      "stars": 1253,
       "mergedPRs": 2,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/40313210?v=4",
@@ -1005,23 +1179,8 @@
       ]
     },
     {
-      "repository": "craffel/pretty-midi",
-      "stars": 1049,
-      "mergedPRs": 1,
-      "iconKind": "owner-avatar",
-      "iconSource": "https://avatars.githubusercontent.com/u/417568?u=36c321b947898237f3fcaa5034827cb2da432e44&v=4",
-      "prs": [
-        {
-          "number": 266,
-          "url": "https://github.com/craffel/pretty-midi/pull/266",
-          "title": "Make written MIDI tempo rounding opt-in",
-          "merged_at": "2026-10-27T01:21:04Z"
-        }
-      ]
-    },
-    {
       "repository": "better-lyrics/better-lyrics",
-      "stars": 1005,
+      "stars": 1129,
       "mergedPRs": 1,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/241627946?v=4",
@@ -1035,8 +1194,44 @@
       ]
     },
     {
+      "repository": "nocompiler-dev/h5i",
+      "stars": 1069,
+      "mergedPRs": 2,
+      "iconKind": "owner-avatar",
+      "iconSource": "https://avatars.githubusercontent.com/u/272305047?v=4&s=128",
+      "prs": [
+        {
+          "number": 489,
+          "url": "https://github.com/nocompiler-dev/h5i/pull/489",
+          "title": "fix: warn when H5I_AGENT is invalid",
+          "merged_at": "2026-08-13T16:36:21Z"
+        },
+        {
+          "number": 379,
+          "url": "https://github.com/nocompiler-dev/h5i/pull/379",
+          "title": "Add JSON output to recall search",
+          "merged_at": "2026-07-30T03:06:41Z"
+        }
+      ]
+    },
+    {
+      "repository": "craffel/pretty-midi",
+      "stars": 1062,
+      "mergedPRs": 1,
+      "iconKind": "owner-avatar",
+      "iconSource": "https://avatars.githubusercontent.com/u/417568?u=36c321b947898237f3fcaa5034827cb2da432e44&v=4",
+      "prs": [
+        {
+          "number": 266,
+          "url": "https://github.com/craffel/pretty-midi/pull/266",
+          "title": "Make written MIDI tempo rounding opt-in",
+          "merged_at": "2026-10-27T01:21:04Z"
+        }
+      ]
+    },
+    {
       "repository": "abey79/vpype",
-      "stars": 981,
+      "stars": 994,
       "mergedPRs": 1,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/49431240?u=5148fbf93b4a75ca6a783142ed771506a6cdf051&v=4",
@@ -1050,29 +1245,23 @@
       ]
     },
     {
-      "repository": "h5i-dev/h5i",
+      "repository": "elmohq/elmo",
       "stars": 898,
-      "mergedPRs": 2,
+      "mergedPRs": 1,
       "iconKind": "owner-avatar",
-      "iconSource": "https://avatars.githubusercontent.com/u/272305047?v=4",
+      "iconSource": "https://avatars.githubusercontent.com/u/229394758?v=4",
       "prs": [
         {
-          "number": 489,
-          "url": "https://github.com/h5i-dev/h5i/pull/489",
-          "title": "fix: warn when H5I_AGENT is invalid",
-          "merged_at": "2026-08-13T16:36:21Z"
-        },
-        {
-          "number": 379,
-          "url": "https://github.com/h5i-dev/h5i/pull/379",
-          "title": "Add JSON output to recall search",
-          "merged_at": "2026-07-30T03:06:41Z"
+          "number": 516,
+          "url": "https://github.com/elmohq/elmo/pull/516",
+          "title": "Preserve report page URLs during analysis",
+          "merged_at": "2026-08-06T20:31:31Z"
         }
       ]
     },
     {
       "repository": "asamassekou10/ship-safe",
-      "stars": 870,
+      "stars": 876,
       "mergedPRs": 2,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/208567150?u=88c23c8aa7859d2d5aeff9ee1c880a052426fcd7&v=4",
@@ -1093,7 +1282,7 @@
     },
     {
       "repository": "Zhou-Shilin/Aether",
-      "stars": 767,
+      "stars": 815,
       "mergedPRs": 1,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/86581525?u=9c19b4f2476e54b4de8748cfffc0e23274e62c87&v=4",
@@ -1107,38 +1296,23 @@
       ]
     },
     {
-      "repository": "agentic-os-org/ANOLISA",
-      "stars": 660,
+      "repository": "MediaArea/MediaInfoLib",
+      "stars": 813,
       "mergedPRs": 1,
       "iconKind": "owner-avatar",
-      "iconSource": "https://avatars.githubusercontent.com/u/326861446?v=4",
+      "iconSource": "https://avatars.githubusercontent.com/u/7846736?v=4&s=128",
       "prs": [
         {
-          "number": 2171,
-          "url": "https://github.com/agentic-os-org/ANOLISA/pull/2171",
-          "title": "fix(anolisa): clarify missing repo index",
-          "merged_at": "2026-08-03T23:05:55Z"
-        }
-      ]
-    },
-    {
-      "repository": "DjangoCRM/django-crm",
-      "stars": 648,
-      "mergedPRs": 1,
-      "iconKind": "owner-avatar",
-      "iconSource": "https://avatars.githubusercontent.com/u/170883296?u=e060815fc23eb13b84cb863d7cd5998eef2479bd&v=4",
-      "prs": [
-        {
-          "number": 483,
-          "url": "https://github.com/DjangoCRM/django-crm/pull/483",
-          "title": "Copy request website to new leads",
-          "merged_at": "2026-07-29T17:48:49Z"
+          "number": 3068,
+          "url": "https://github.com/MediaArea/MediaInfoLib/pull/3068",
+          "title": "Matroska: Report rotation for rectangular projections",
+          "merged_at": "2026-12-08T15:21:47Z"
         }
       ]
     },
     {
       "repository": "wainmann/agent-manager",
-      "stars": 639,
+      "stars": 738,
       "mergedPRs": 2,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/345562134?v=4",
@@ -1158,23 +1332,38 @@
       ]
     },
     {
-      "repository": "bolshakov/stoplight",
-      "stars": 629,
+      "repository": "agentic-os-org/ANOLISA",
+      "stars": 690,
       "mergedPRs": 1,
       "iconKind": "owner-avatar",
-      "iconSource": "https://avatars.githubusercontent.com/u/991265?u=eb5803fbcd857ba2ae769f9137cdb241ce39fe0b&v=4",
+      "iconSource": "https://avatars.githubusercontent.com/u/326861446?v=4",
       "prs": [
         {
-          "number": 836,
-          "url": "https://github.com/bolshakov/stoplight/pull/836",
-          "title": "fix: scope the rescue to the guarded call in run strategies",
-          "merged_at": "2026-07-22T16:32:31Z"
+          "number": 2171,
+          "url": "https://github.com/agentic-os-org/ANOLISA/pull/2171",
+          "title": "fix(anolisa): clarify missing repo index",
+          "merged_at": "2026-08-03T23:05:55Z"
+        }
+      ]
+    },
+    {
+      "repository": "DjangoCRM/django-crm",
+      "stars": 663,
+      "mergedPRs": 1,
+      "iconKind": "owner-avatar",
+      "iconSource": "https://avatars.githubusercontent.com/u/170883296?u=e060815fc23eb13b84cb863d7cd5998eef2479bd&v=4",
+      "prs": [
+        {
+          "number": 483,
+          "url": "https://github.com/DjangoCRM/django-crm/pull/483",
+          "title": "Copy request website to new leads",
+          "merged_at": "2026-07-29T17:48:49Z"
         }
       ]
     },
     {
       "repository": "spnda/fastgltf",
-      "stars": 621,
+      "stars": 640,
       "mergedPRs": 1,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/43609023?u=686e6bda8729c97a3538697058096dd8eb118ecc&v=4",
@@ -1188,8 +1377,23 @@
       ]
     },
     {
+      "repository": "bolshakov/stoplight",
+      "stars": 632,
+      "mergedPRs": 1,
+      "iconKind": "owner-avatar",
+      "iconSource": "https://avatars.githubusercontent.com/u/991265?u=eb5803fbcd857ba2ae769f9137cdb241ce39fe0b&v=4",
+      "prs": [
+        {
+          "number": 836,
+          "url": "https://github.com/bolshakov/stoplight/pull/836",
+          "title": "fix: scope the rescue to the guarded call in run strategies",
+          "merged_at": "2026-07-22T16:32:31Z"
+        }
+      ]
+    },
+    {
       "repository": "felladrin/MiniSearch",
-      "stars": 608,
+      "stars": 615,
       "mergedPRs": 3,
       "iconKind": "project-icon",
       "iconSource": "https://raw.githubusercontent.com/felladrin/MiniSearch/main/client/public/favicon.png",
@@ -1216,7 +1420,7 @@
     },
     {
       "repository": "havit/Havit.Blazor",
-      "stars": 604,
+      "stars": 608,
       "mergedPRs": 1,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/12955593?v=4",
@@ -1230,23 +1434,8 @@
       ]
     },
     {
-      "repository": "elmohq/elmo",
-      "stars": 574,
-      "mergedPRs": 1,
-      "iconKind": "owner-avatar",
-      "iconSource": "https://avatars.githubusercontent.com/u/229394758?v=4",
-      "prs": [
-        {
-          "number": 516,
-          "url": "https://github.com/elmohq/elmo/pull/516",
-          "title": "Preserve report page URLs during analysis",
-          "merged_at": "2026-08-06T20:31:31Z"
-        }
-      ]
-    },
-    {
       "repository": "EpicGames/PixelStreamingInfrastructure",
-      "stars": 556,
+      "stars": 575,
       "mergedPRs": 1,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/6615685?v=4",
@@ -1260,23 +1449,8 @@
       ]
     },
     {
-      "repository": "Boeing/config-file-validator",
-      "stars": 518,
-      "mergedPRs": 1,
-      "iconKind": "owner-avatar",
-      "iconSource": "https://avatars.githubusercontent.com/u/13895029?v=4",
-      "prs": [
-        {
-          "number": 619,
-          "url": "https://github.com/Boeing/config-file-validator/pull/619",
-          "title": "fix(yamlfmt): expand flow collections under the key's real column",
-          "merged_at": "2026-07-31T20:10:11Z"
-        }
-      ]
-    },
-    {
       "repository": "floci-io/floci-ui",
-      "stars": 500,
+      "stars": 564,
       "mergedPRs": 2,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/271436837?v=4",
@@ -1296,12 +1470,54 @@
       ]
     },
     {
+      "repository": "Boeing/config-file-validator",
+      "stars": 519,
+      "mergedPRs": 1,
+      "iconKind": "owner-avatar",
+      "iconSource": "https://avatars.githubusercontent.com/u/13895029?v=4",
+      "prs": [
+        {
+          "number": 619,
+          "url": "https://github.com/Boeing/config-file-validator/pull/619",
+          "title": "fix(yamlfmt): expand flow collections under the key's real column",
+          "merged_at": "2026-07-31T20:10:11Z"
+        }
+      ]
+    },
+    {
+      "repository": "foliojs/png.js",
+      "stars": 501,
+      "mergedPRs": 1,
+      "iconKind": "owner-avatar",
+      "iconSource": "https://avatars.githubusercontent.com/u/41874169?v=4&s=128",
+      "prs": [
+        {
+          "number": 110,
+          "url": "https://github.com/foliojs/png.js/pull/110",
+          "title": "Fix RGBA conversion of 16-bit PNG samples",
+          "merged_at": "2026-11-14T10:32:01Z"
+        }
+      ]
+    },
+    {
       "repository": "openwong2kim/wmux",
-      "stars": 448,
-      "mergedPRs": 67,
+      "stars": 478,
+      "mergedPRs": 69,
       "iconKind": "project-icon",
       "iconSource": "https://raw.githubusercontent.com/openwong2kim/wmux/main/assets/icon.png",
       "prs": [
+        {
+          "number": 3788,
+          "url": "https://github.com/openwong2kim/wmux/pull/3788",
+          "title": "fix(browser-repl): wait for an idle runner to close before sending the next run",
+          "merged_at": "2026-12-12T18:58:03Z"
+        },
+        {
+          "number": 3764,
+          "url": "https://github.com/openwong2kim/wmux/pull/3764",
+          "title": "fix(daemon): stop reusing stale screens after a resize round trip or ring clear",
+          "merged_at": "2026-12-12T03:56:33Z"
+        },
         {
           "number": 2170,
           "url": "https://github.com/openwong2kim/wmux/pull/2170",
@@ -1708,7 +1924,7 @@
     },
     {
       "repository": "getsentry/junior",
-      "stars": 409,
+      "stars": 445,
       "mergedPRs": 1,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/1396951?v=4",
@@ -1723,7 +1939,7 @@
     },
     {
       "repository": "fajarhide/contexere",
-      "stars": 377,
+      "stars": 383,
       "mergedPRs": 1,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/4769529?u=f7ef5f8c9a661d3b123a60b14136450dc9a7eb30&v=4",
@@ -1738,7 +1954,7 @@
     },
     {
       "repository": "SirAllap/agentglass",
-      "stars": 347,
+      "stars": 351,
       "mergedPRs": 1,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/53468881?u=64289d0999be8f0a6740390d09a96e896994fd4d&v=4",
@@ -1753,7 +1969,7 @@
     },
     {
       "repository": "ViciousSquid/Dosidicus",
-      "stars": 333,
+      "stars": 343,
       "mergedPRs": 2,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/161540961?u=29c62acda6d18c43e00d6b07748b4b333d725eee&v=4",
@@ -1788,23 +2004,23 @@
       ]
     },
     {
-      "repository": "OpenDreamProject/OpenDream",
-      "stars": 282,
+      "repository": "alplabai/signex",
+      "stars": 311,
       "mergedPRs": 1,
       "iconKind": "owner-avatar",
-      "iconSource": "https://avatars.githubusercontent.com/u/116671711?v=4",
+      "iconSource": "https://avatars.githubusercontent.com/u/178675092?v=4",
       "prs": [
         {
-          "number": 2690,
-          "url": "https://github.com/OpenDreamProject/OpenDream/pull/2690",
-          "title": "Fix disassembling lateral proc overrides",
-          "merged_at": "2026-08-22T04:12:40Z"
+          "number": 489,
+          "url": "https://github.com/alplabai/signex/pull/489",
+          "title": "docs(readme): add download and install guidance",
+          "merged_at": "2026-10-22T20:14:18Z"
         }
       ]
     },
     {
       "repository": "alpha-omega-security/scrutineer",
-      "stars": 264,
+      "stars": 306,
       "mergedPRs": 2,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/276706088?v=4",
@@ -1824,8 +2040,23 @@
       ]
     },
     {
+      "repository": "OpenDreamProject/OpenDream",
+      "stars": 285,
+      "mergedPRs": 1,
+      "iconKind": "owner-avatar",
+      "iconSource": "https://avatars.githubusercontent.com/u/116671711?v=4",
+      "prs": [
+        {
+          "number": 2690,
+          "url": "https://github.com/OpenDreamProject/OpenDream/pull/2690",
+          "title": "Fix disassembling lateral proc overrides",
+          "merged_at": "2026-08-22T04:12:40Z"
+        }
+      ]
+    },
+    {
       "repository": "sandstone-mc/sandstone",
-      "stars": 254,
+      "stars": 259,
       "mergedPRs": 1,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/117723663?v=4",
@@ -1839,8 +2070,53 @@
       ]
     },
     {
+      "repository": "btsouth/toolport",
+      "stars": 251,
+      "mergedPRs": 1,
+      "iconKind": "owner-avatar",
+      "iconSource": "https://avatars.githubusercontent.com/u/258147599?u=5836d0efa87231ede9c10868109761f9e98e34db&v=4",
+      "prs": [
+        {
+          "number": 543,
+          "url": "https://github.com/btsouth/toolport/pull/543",
+          "title": "fix: keep unbound rate-limit counters in memory",
+          "merged_at": "2026-07-29T22:12:41Z"
+        }
+      ]
+    },
+    {
+      "repository": "NovaCode37/Prism-platform",
+      "stars": 246,
+      "mergedPRs": 1,
+      "iconKind": "owner-avatar",
+      "iconSource": "https://avatars.githubusercontent.com/u/151601307?u=fce267324bc7ebbfe1bd38dd8f4e3d476f21ec81&v=4&s=128",
+      "prs": [
+        {
+          "number": 276,
+          "url": "https://github.com/NovaCode37/Prism-platform/pull/276",
+          "title": "Add a clear action for recent extension targets",
+          "merged_at": "2026-08-17T08:15:12Z"
+        }
+      ]
+    },
+    {
+      "repository": "wingfoil-io/wingfoil",
+      "stars": 242,
+      "mergedPRs": 1,
+      "iconKind": "owner-avatar",
+      "iconSource": "https://avatars.githubusercontent.com/u/222949762?v=4",
+      "prs": [
+        {
+          "number": 845,
+          "url": "https://github.com/wingfoil-io/wingfoil/pull/845",
+          "title": "fix(bench): join the worker during shutdown",
+          "merged_at": "2026-08-15T22:29:17Z"
+        }
+      ]
+    },
+    {
       "repository": "DobermanCore/Doberman-Core",
-      "stars": 247,
+      "stars": 240,
       "mergedPRs": 2,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/320764122?v=4",
@@ -1860,38 +2136,8 @@
       ]
     },
     {
-      "repository": "btsouth/toolport",
-      "stars": 236,
-      "mergedPRs": 1,
-      "iconKind": "owner-avatar",
-      "iconSource": "https://avatars.githubusercontent.com/u/258147599?u=5836d0efa87231ede9c10868109761f9e98e34db&v=4",
-      "prs": [
-        {
-          "number": 543,
-          "url": "https://github.com/btsouth/toolport/pull/543",
-          "title": "fix: keep unbound rate-limit counters in memory",
-          "merged_at": "2026-07-29T22:12:41Z"
-        }
-      ]
-    },
-    {
-      "repository": "wingfoil-io/wingfoil",
-      "stars": 231,
-      "mergedPRs": 1,
-      "iconKind": "owner-avatar",
-      "iconSource": "https://avatars.githubusercontent.com/u/222949762?v=4",
-      "prs": [
-        {
-          "number": 845,
-          "url": "https://github.com/wingfoil-io/wingfoil/pull/845",
-          "title": "fix(bench): join the worker during shutdown",
-          "merged_at": "2026-08-15T22:29:17Z"
-        }
-      ]
-    },
-    {
       "repository": "Cloudinvoke/libunftp",
-      "stars": 220,
+      "stars": 221,
       "mergedPRs": 1,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/30377814?v=4",
@@ -1905,23 +2151,8 @@
       ]
     },
     {
-      "repository": "alplabai/signex",
-      "stars": 217,
-      "mergedPRs": 1,
-      "iconKind": "owner-avatar",
-      "iconSource": "https://avatars.githubusercontent.com/u/178675092?v=4",
-      "prs": [
-        {
-          "number": 489,
-          "url": "https://github.com/alplabai/signex/pull/489",
-          "title": "docs(readme): add download and install guidance",
-          "merged_at": "2026-10-22T20:14:18Z"
-        }
-      ]
-    },
-    {
       "repository": "kmolan/multicalc-rust",
-      "stars": 191,
+      "stars": 197,
       "mergedPRs": 1,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/56064630?u=225c2b4759ba622b758608fe18c6ebacfe114d47&v=4",
@@ -1936,7 +2167,7 @@
     },
     {
       "repository": "swapnildahiphale/OpenSRE",
-      "stars": 177,
+      "stars": 192,
       "mergedPRs": 1,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/13692814?u=988002a60af4495cd892b07ba3fa5e9dfb95dd67&v=4",
@@ -1951,7 +2182,7 @@
     },
     {
       "repository": "colyseus/schema",
-      "stars": 174,
+      "stars": 175,
       "mergedPRs": 1,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/28384334?v=4",
@@ -1987,7 +2218,7 @@
     },
     {
       "repository": "KaotoIO/kaoto",
-      "stars": 132,
+      "stars": 137,
       "mergedPRs": 1,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/85999981?v=4",
@@ -2002,7 +2233,7 @@
     },
     {
       "repository": "willdady/platypus",
-      "stars": 130,
+      "stars": 134,
       "mergedPRs": 1,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/204259?u=b563d78d47c747c114448184343ea661c4e558f0&v=4",
@@ -2017,7 +2248,7 @@
     },
     {
       "repository": "cdnjs/api-server",
-      "stars": 122,
+      "stars": 124,
       "mergedPRs": 1,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/637362?v=4",
@@ -2031,8 +2262,23 @@
       ]
     },
     {
+      "repository": "Berserk-hub150/skillhawk",
+      "stars": 121,
+      "mergedPRs": 1,
+      "iconKind": "owner-avatar",
+      "iconSource": "https://avatars.githubusercontent.com/u/89993099?u=12520bee2bda96281d5f50d27422e8013558966d&v=4",
+      "prs": [
+        {
+          "number": 45,
+          "url": "https://github.com/Berserk-hub150/skillhawk/pull/45",
+          "title": "docs(contributor-notes): add finding-title writing tip",
+          "merged_at": "2026-08-18T12:05:20Z"
+        }
+      ]
+    },
+    {
       "repository": "ScoopInstaller/Nonportable",
-      "stars": 115,
+      "stars": 118,
       "mergedPRs": 1,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/16618068?v=4",
@@ -2047,7 +2293,7 @@
     },
     {
       "repository": "mopidy/mopidy-mpd",
-      "stars": 112,
+      "stars": 113,
       "mergedPRs": 1,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/451998?v=4",
@@ -2076,23 +2322,8 @@
       ]
     },
     {
-      "repository": "Berserk-hub150/skillhawk",
-      "stars": 70,
-      "mergedPRs": 1,
-      "iconKind": "owner-avatar",
-      "iconSource": "https://avatars.githubusercontent.com/u/89993099?u=12520bee2bda96281d5f50d27422e8013558966d&v=4",
-      "prs": [
-        {
-          "number": 45,
-          "url": "https://github.com/Berserk-hub150/skillhawk/pull/45",
-          "title": "docs(contributor-notes): add finding-title writing tip",
-          "merged_at": "2026-08-18T12:05:20Z"
-        }
-      ]
-    },
-    {
       "repository": "NextCommunity/NextCommunity.github.io",
-      "stars": 68,
+      "stars": 70,
       "mergedPRs": 1,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/86129340?v=4",
@@ -2122,7 +2353,7 @@
     },
     {
       "repository": "awslabs/stickler",
-      "stars": 51,
+      "stars": 55,
       "mergedPRs": 1,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/3299148?v=4",
@@ -2137,7 +2368,7 @@
     },
     {
       "repository": "O2sa/DevImpact",
-      "stars": 37,
+      "stars": 41,
       "mergedPRs": 2,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/99215291?u=29be196f6df06865952e2d59885385f52101d8dd&v=4",
@@ -2158,7 +2389,7 @@
     },
     {
       "repository": "8thpark/geode",
-      "stars": 34,
+      "stars": 33,
       "mergedPRs": 1,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/152932915?v=4",
@@ -2168,6 +2399,21 @@
           "url": "https://github.com/8thpark/geode/pull/162",
           "title": "Settings → Block save after failed connection test",
           "merged_at": "2026-07-29T17:46:25Z"
+        }
+      ]
+    },
+    {
+      "repository": "Capslockb/hermes-live-discord-agent-plugin",
+      "stars": 24,
+      "mergedPRs": 1,
+      "iconKind": "owner-avatar",
+      "iconSource": "https://avatars.githubusercontent.com/u/138304505?u=5bccbe69e1887b37798d633c56ff84a82b3fbe71&v=4&s=128",
+      "prs": [
+        {
+          "number": 28,
+          "url": "https://github.com/Capslockb/hermes-live-discord-agent-plugin/pull/28",
+          "title": "fix(video): await camera state awareness notifications and pass bridge_info",
+          "merged_at": "2026-12-13T20:22:32Z"
         }
       ]
     },
@@ -2187,38 +2433,8 @@
       ]
     },
     {
-      "repository": "hexide-io/HexIDE",
-      "stars": 16,
-      "mergedPRs": 1,
-      "iconKind": "owner-avatar",
-      "iconSource": "https://avatars.githubusercontent.com/u/297727630?v=4",
-      "prs": [
-        {
-          "number": 82,
-          "url": "https://github.com/hexide-io/HexIDE/pull/82",
-          "title": "fix(aichat): update default modelId to claude-opus-5",
-          "merged_at": "2026-08-18T00:47:55Z"
-        }
-      ]
-    },
-    {
-      "repository": "claymore666/docker-net-dhcp",
-      "stars": 15,
-      "mergedPRs": 1,
-      "iconKind": "owner-avatar",
-      "iconSource": "https://avatars.githubusercontent.com/u/11246284?u=1108316ed24c93d03d61bc206b720dd518d944e0&v=4",
-      "prs": [
-        {
-          "number": 553,
-          "url": "https://github.com/claymore666/docker-net-dhcp/pull/553",
-          "title": "ci(labels): parse issue references from PR body in sync-issue-state-labels",
-          "merged_at": "2026-08-16T15:44:46Z"
-        }
-      ]
-    },
-    {
       "repository": "ninadphalak/LLM-Shield-Proxy",
-      "stars": 15,
+      "stars": 21,
       "mergedPRs": 1,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/4983868?u=afa5104e7bda83f46ed4efb4a08195f9bea9e04a&v=4",
@@ -2232,8 +2448,23 @@
       ]
     },
     {
+      "repository": "claymore666/docker-net-dhcp",
+      "stars": 19,
+      "mergedPRs": 1,
+      "iconKind": "owner-avatar",
+      "iconSource": "https://avatars.githubusercontent.com/u/11246284?u=1108316ed24c93d03d61bc206b720dd518d944e0&v=4",
+      "prs": [
+        {
+          "number": 553,
+          "url": "https://github.com/claymore666/docker-net-dhcp/pull/553",
+          "title": "ci(labels): parse issue references from PR body in sync-issue-state-labels",
+          "merged_at": "2026-08-16T15:44:46Z"
+        }
+      ]
+    },
+    {
       "repository": "dynawo/dyn-grid-compliance-verification",
-      "stars": 12,
+      "stars": 13,
       "mergedPRs": 1,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/47146698?v=4",
@@ -2263,7 +2494,7 @@
     },
     {
       "repository": "jonathandeamer/lookit",
-      "stars": 9,
+      "stars": 10,
       "mergedPRs": 1,
       "iconKind": "owner-avatar",
       "iconSource": "https://avatars.githubusercontent.com/u/202770?u=519ca26205fdf97dfa038a99fe78f5e0d8e2db94&v=4",
@@ -2273,6 +2504,63 @@
           "url": "https://github.com/jonathandeamer/lookit/pull/169",
           "title": "test(tui): cover both repeated link occurrences",
           "merged_at": "2026-08-18T13:29:58Z"
+        }
+      ]
+    },
+    {
+      "repository": "DayuanJiang/PecoFence-plugins",
+      "stars": 5,
+      "mergedPRs": 8,
+      "iconKind": "owner-avatar",
+      "iconSource": "https://avatars.githubusercontent.com/u/34411969?u=2e39723139bb0dae3d267fc55e8cbc9e705455be&v=4&s=128",
+      "prs": [
+        {
+          "number": 25,
+          "url": "https://github.com/DayuanJiang/PecoFence-plugins/pull/25",
+          "title": "Update pomodoro to 1.0.2",
+          "merged_at": "2026-11-26T06:40:54Z"
+        },
+        {
+          "number": 24,
+          "url": "https://github.com/DayuanJiang/PecoFence-plugins/pull/24",
+          "title": "Update tally to 1.0.1",
+          "merged_at": "2026-11-26T06:36:16Z"
+        },
+        {
+          "number": 23,
+          "url": "https://github.com/DayuanJiang/PecoFence-plugins/pull/23",
+          "title": "Update pomodoro to 1.0.1",
+          "merged_at": "2026-11-26T05:49:53Z"
+        },
+        {
+          "number": 22,
+          "url": "https://github.com/DayuanJiang/PecoFence-plugins/pull/22",
+          "title": "Add calculator",
+          "merged_at": "2026-11-26T03:16:16Z"
+        },
+        {
+          "number": 21,
+          "url": "https://github.com/DayuanJiang/PecoFence-plugins/pull/21",
+          "title": "Update calendar to 1.0.1",
+          "merged_at": "2026-11-26T02:58:35Z"
+        },
+        {
+          "number": 20,
+          "url": "https://github.com/DayuanJiang/PecoFence-plugins/pull/20",
+          "title": "Add calendar",
+          "merged_at": "2026-11-26T02:53:34Z"
+        },
+        {
+          "number": 18,
+          "url": "https://github.com/DayuanJiang/PecoFence-plugins/pull/18",
+          "title": "Add tally",
+          "merged_at": "2026-11-24T06:11:19Z"
+        },
+        {
+          "number": 16,
+          "url": "https://github.com/DayuanJiang/PecoFence-plugins/pull/16",
+          "title": "Add pomodoro",
+          "merged_at": "2026-11-23T06:44:40Z"
         }
       ]
     },
@@ -2344,18 +2632,18 @@
     },
     {
       "name": "windows",
-      "count": 8
-    },
-    {
-      "name": "claude-code",
-      "count": 6
-    },
-    {
-      "name": "llm",
-      "count": 6
+      "count": 9
     },
     {
       "name": "ai-agents",
+      "count": 7
+    },
+    {
+      "name": "linux",
+      "count": 7
+    },
+    {
+      "name": "claude-code",
       "count": 6
     },
     {
@@ -2363,7 +2651,7 @@
       "count": 6
     },
     {
-      "name": "linux",
+      "name": "llm",
       "count": 6
     },
     {
@@ -2372,19 +2660,15 @@
     },
     {
       "name": "terminal",
-      "count": 4
+      "count": 5
     },
     {
       "name": "browser-automation",
       "count": 4
     },
     {
-      "name": "electron",
-      "count": 3
-    },
-    {
-      "name": "ai-tools",
-      "count": 3
+      "name": "cli",
+      "count": 4
     },
     {
       "name": "browser",
@@ -2395,7 +2679,23 @@
       "count": 3
     },
     {
-      "name": "cli",
+      "name": "claude",
+      "count": 3
+    },
+    {
+      "name": "electron",
+      "count": 3
+    },
+    {
+      "name": "ollama",
+      "count": 3
+    },
+    {
+      "name": "python",
+      "count": 3
+    },
+    {
+      "name": "remote-desktop",
       "count": 3
     },
     {
@@ -2403,7 +2703,47 @@
       "count": 3
     },
     {
+      "name": "self-hosted",
+      "count": 3
+    },
+    {
+      "name": "3d",
+      "count": 2
+    },
+    {
+      "name": "agentic-ai",
+      "count": 2
+    },
+    {
+      "name": "ai",
+      "count": 2
+    },
+    {
+      "name": "ai-tools",
+      "count": 2
+    },
+    {
+      "name": "android",
+      "count": 2
+    },
+    {
+      "name": "automation",
+      "count": 2
+    },
+    {
+      "name": "browser-agent",
+      "count": 2
+    },
+    {
+      "name": "chatgpt",
+      "count": 2
+    },
+    {
       "name": "deepseek",
+      "count": 2
+    },
+    {
+      "name": "email",
       "count": 2
     },
     {
@@ -2415,39 +2755,7 @@
       "count": 2
     },
     {
-      "name": "ai",
-      "count": 2
-    },
-    {
-      "name": "text-to-speech",
-      "count": 2
-    },
-    {
-      "name": "tts",
-      "count": 2
-    },
-    {
-      "name": "3d",
-      "count": 2
-    },
-    {
-      "name": "svg",
-      "count": 2
-    },
-    {
       "name": "grok",
-      "count": 2
-    },
-    {
-      "name": "android",
-      "count": 2
-    },
-    {
-      "name": "p2p",
-      "count": 2
-    },
-    {
-      "name": "self-hosted",
       "count": 2
     },
     {
@@ -2455,23 +2763,7 @@
       "count": 2
     },
     {
-      "name": "python",
-      "count": 2
-    },
-    {
-      "name": "web-scraping",
-      "count": 2
-    },
-    {
-      "name": "automation",
-      "count": 2
-    },
-    {
-      "name": "claude",
-      "count": 2
-    },
-    {
-      "name": "ollama",
+      "name": "mcp-server",
       "count": 2
     },
     {
@@ -2479,62 +2771,72 @@
       "count": 2
     },
     {
-      "name": "typescript",
+      "name": "p2p",
       "count": 2
     },
     {
-      "name": "powershell",
-      "count": 1
+      "name": "privacy",
+      "count": 2
     },
     {
-      "name": "statusline",
-      "count": 1
+      "name": "rdp",
+      "count": 2
     },
     {
-      "name": "audiobook",
-      "count": 1
-    },
-    {
-      "name": "cuda",
-      "count": 1
+      "name": "svg",
+      "count": 2
     }
   ],
-  "starredRepositoryCount": 37,
+  "starredRepositoryCount": 42,
   "rankings": {
     "byStars": [
       "remotion-dev/remotion",
-      "xyflow/xyflow",
-      "dgtlmoon/changedetection.io",
-      "raysan5/raylib",
-      "nicolargo/glances",
-      "4ian/GDevelop"
+      "phaserjs/phaser",
+      "xyflow/xyflow"
     ],
     "byMergedPRs": [
       "openwong2kim/wmux",
-      "lidge-jun/opencodex",
-      "melonjs/melonJS",
-      "dgtlmoon/changedetection.io",
-      "getkin/kin-openapi",
-      "felladrin/MiniSearch"
+      "DayuanJiang/PecoFence",
+      "lidge-jun/opencodex"
+    ],
+    "notRanked": [
+      "DayuanJiang/PecoFence-plugins"
     ]
   },
   "featuredProjects": [
     {
-      "name": "huemantics",
-      "url": "https://huemantics.pages.dev/"
-    },
-    {
       "name": "IconFlow",
       "url": "https://ai-iconflow.com/"
+    },
+    {
+      "name": "huemantics",
+      "url": "https://huemantics.pages.dev/"
     },
     {
       "name": "Tokyo Game Show",
       "url": "https://tgs.best/"
     },
     {
-      "name": "LumenDeck",
-      "url": "https://github.com/snowyukitty/LumenDeck",
-      "status": "Development preview"
+      "name": "x split x",
+      "url": "https://xsplitx.pages.dev/"
+    },
+    {
+      "name": "Clawds",
+      "url": "https://clawds.dev/"
+    },
+    {
+      "name": "Lenses and the Map",
+      "url": "https://lenses-and-the-map.pages.dev/"
+    }
+  ],
+  "moreProjects": [
+    {
+      "name": "Anthropic Institutional Observatory",
+      "url": "https://anthropicai.pages.dev/"
+    },
+    {
+      "name": "Dario Amodei & Anthropic Dossier",
+      "url": "https://dario-amodei.pages.dev/"
     },
     {
       "name": "Keytrix",
@@ -2542,9 +2844,82 @@
       "status": "In development"
     },
     {
+      "name": "relaylet",
+      "url": "https://relaylet.pages.dev/",
+      "status": "In development"
+    },
+    {
+      "name": "LumenDeck",
+      "url": "https://github.com/snowyukitty/LumenDeck",
+      "status": "Development preview"
+    },
+    {
       "name": "Agent Orchestrator",
       "url": "https://github.com/snowyukitty/agent-orchestrator",
       "status": "In development"
+    },
+    {
+      "name": "YOROZORA",
+      "url": "https://yorozora.pages.dev/"
+    },
+    {
+      "name": "Snowy Repo Quest",
+      "url": "https://snowy-repo-quest.pages.dev/"
+    },
+    {
+      "name": "Game Hype Radar",
+      "url": "https://game-radar.pages.dev/"
+    },
+    {
+      "name": "Hitohira Hana",
+      "url": "https://www.hitohira-hana.com/"
+    }
+  ],
+  "publicRepositories": [
+    {
+      "name": "Scene Output Control",
+      "repo": "snowyukitty/scene-output-control",
+      "url": "https://github.com/snowyukitty/scene-output-control"
+    },
+    {
+      "name": "Lumark",
+      "repo": "snowyukitty/lumark-watermarker",
+      "url": "https://github.com/snowyukitty/lumark-watermarker"
+    },
+    {
+      "name": "Psycho-Sleuth Subtitles",
+      "repo": "snowyukitty/psycho-sleuth-subtitles",
+      "url": "https://github.com/snowyukitty/psycho-sleuth-subtitles"
+    },
+    {
+      "name": "agent-terminal-status",
+      "repo": "snowyukitty/agent-terminal-status",
+      "url": "https://github.com/snowyukitty/agent-terminal-status"
+    },
+    {
+      "name": "emojikit",
+      "repo": "snowyukitty/emojikit",
+      "url": "https://github.com/snowyukitty/emojikit"
+    },
+    {
+      "name": "Snowy HyperFrames",
+      "repo": "snowyukitty/snowy-hyperframes",
+      "url": "https://github.com/snowyukitty/snowy-hyperframes"
+    },
+    {
+      "name": "Snowy Style Atlas",
+      "repo": "snowyukitty/mvp-snowy-style-atlas",
+      "url": "https://github.com/snowyukitty/mvp-snowy-style-atlas"
+    },
+    {
+      "name": "AI Stack Atlas",
+      "repo": "snowyukitty/ai-stack-atlas",
+      "url": "https://github.com/snowyukitty/ai-stack-atlas"
+    },
+    {
+      "name": "ramarket",
+      "repo": "snowyukitty/ramarket",
+      "url": "https://github.com/snowyukitty/ramarket"
     }
   ],
   "discord": "https://discord.com/users/676210679899881484",
