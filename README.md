@@ -9,7 +9,6 @@ I hate lies. So, so, so much. (｡•́︿•̀｡)
 For many years, I put my own interests aside to devote myself to volunteer work. ❤️
 
 <p><a href="https://snowy-smile.com/" title="Website — snowy-smile.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-website-dark.svg?v=aec9408018624eb1"><img src="assets/contact-website-light.svg?v=aec9408018624eb1" alt="Website — snowy-smile.com" width="48"></picture></a>
-<a href="https://x.com/snowy_smile_" title="X — @snowy_smile_"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-x-dark.svg?v=9afe434fbc681422"><img src="assets/contact-x-light.svg?v=85128b9a90aa7a48" alt="X — @snowy_smile_" width="48"></picture></a>
 <a href="https://discord.com/users/676210679899881484" title="Discord — say hello to Snowy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-discord-dark.svg?v=7b50ac61e1d0f3c8"><img src="assets/contact-discord-light.svg?v=7b50ac61e1d0f3c8" alt="Discord — say hello to Snowy" width="48"></picture></a></p>
 
 <p align="center"><a href="#things-i-make"><img src="assets/ribbon-make.png?v=a389281f47ac0b57" alt="Things I make — painted section ribbon" width="780"></a></p>
