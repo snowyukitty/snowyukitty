@@ -227,19 +227,19 @@ A small selection from my [GitHub stars](https://github.com/snowyukitty?tab=star
 
 <p align="center"><a href="https://snowyukitty.com/"><picture><source media="(prefers-color-scheme: dark) and (max-width: 500px)" srcset="assets/coda-compact-dark.svg?v=092192d01a1025e3"><source media="(max-width: 500px)" srcset="assets/coda-compact-light.svg?v=c6850e7d82a6a829"><source media="(prefers-color-scheme: dark)" srcset="assets/coda-dark.svg?v=64433a9d1cf090f4"><img src="assets/coda-light.svg?v=15aa9b32fb1d82ca" alt="snowyukitty.com — A little space to wander: a white pixel kitten wiggling before it pounces on a butterfly." width="380"></picture></a></p>
 
----
-
-<details><summary><sub>On the side: 6 short films</sub></summary>
+### On the side: short films
 
 <sub>Small films I made with Claude. They play in a little [GitHub Pages cinema](https://snowyukitty.github.io/snowyukitty/).</sub>
 
-- [Windows-Light](https://snowyukitty.github.io/snowyukitty/#windows-light) · 2:50 — A pixel music video painted in code. v0.2.
-- [Anthropic, Claude & Clawd](https://snowyukitty.github.io/snowyukitty/#clawd) · 1:26 — A first look at a 30-minute film in progress.
-- [The City That Isn't Real](https://snowyukitty.github.io/snowyukitty/#gta) · 7:43 — A late-night radio history of GTA.
-- [Market or Marriage](https://snowyukitty.github.io/snowyukitty/#market) · 8:49 — Big Tech's stock prices against its founders' marriages.
-- [Anima](https://snowyukitty.github.io/snowyukitty/#anima) · 8:52 — A journey through Japanese animation.
-- [Okaeri no Machi](https://snowyukitty.github.io/snowyukitty/#yonago) · 5:59 — A small film about the place I call home.
+<p align="center"><a href="https://snowyukitty.github.io/snowyukitty/#windows-light"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/film-windows-light-dark.svg?v=0953e21a9ee6c0b2"><img src="assets/film-windows-light-light.svg?v=0953e21a9ee6c0b2" alt="Windows-Light · 2:50 — A pixel music video painted in code. v0.2." width="124"></picture></a>
+<a href="https://snowyukitty.github.io/snowyukitty/#clawd"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/film-clawd-dark.svg?v=7cb1e9476c98dc96"><img src="assets/film-clawd-light.svg?v=7cb1e9476c98dc96" alt="Anthropic, Claude &amp; Clawd · 1:26 — A first look at a 30-minute film in progress." width="124"></picture></a>
+<a href="https://snowyukitty.github.io/snowyukitty/#gta"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/film-gta-dark.svg?v=031ffba5ba21684d"><img src="assets/film-gta-light.svg?v=031ffba5ba21684d" alt="The City That Isn't Real · 7:43 — A late-night radio history of GTA." width="124"></picture></a>
+<a href="https://snowyukitty.github.io/snowyukitty/#market"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/film-market-dark.svg?v=99f8697b5c9435ba"><img src="assets/film-market-light.svg?v=99f8697b5c9435ba" alt="Market or Marriage · 8:49 — Big Tech's stock prices against its founders' marriages." width="124"></picture></a>
+<a href="https://snowyukitty.github.io/snowyukitty/#anima"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/film-anima-dark.svg?v=9e975df5505b6887"><img src="assets/film-anima-light.svg?v=9e975df5505b6887" alt="Anima · 8:52 — A journey through Japanese animation." width="124"></picture></a>
+<a href="https://snowyukitty.github.io/snowyukitty/#yonago"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/film-yonago-dark.svg?v=227d91a47d4a8ddb"><img src="assets/film-yonago-light.svg?v=227d91a47d4a8ddb" alt="Okaeri no Machi · 5:59 — A small film about the place I call home." width="124"></picture></a></p>
 
-</details>
+<p align="center"><sub><a href="https://snowyukitty.github.io/snowyukitty/#windows-light">Windows-Light</a> · <a href="https://snowyukitty.github.io/snowyukitty/#clawd">Anthropic, Claude &amp; Clawd</a> · <a href="https://snowyukitty.github.io/snowyukitty/#gta">The City That Isn't Real</a> · <a href="https://snowyukitty.github.io/snowyukitty/#market">Market or Marriage</a> · <a href="https://snowyukitty.github.io/snowyukitty/#anima">Anima</a> · <a href="https://snowyukitty.github.io/snowyukitty/#yonago">Okaeri no Machi</a></sub></p>
+
+---
 
 [More projects, photographs, and the days in between →](https://snowy-smile.com/)
