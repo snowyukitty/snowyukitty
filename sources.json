@@ -2792,12 +2792,24 @@
     "byStars": [
       "remotion-dev/remotion",
       "phaserjs/phaser",
-      "xyflow/xyflow"
+      "xyflow/xyflow",
+      "dgtlmoon/changedetection.io",
+      "raysan5/raylib",
+      "nicolargo/glances",
+      "4ian/GDevelop",
+      "Automattic/mongoose",
+      "go-playground/validator"
     ],
     "byMergedPRs": [
       "openwong2kim/wmux",
       "DayuanJiang/PecoFence",
-      "lidge-jun/opencodex"
+      "lidge-jun/opencodex",
+      "melonjs/melonJS",
+      "dgtlmoon/changedetection.io",
+      "getkin/kin-openapi",
+      "felladrin/MiniSearch",
+      "ast-grep/ast-grep",
+      "cloudflare/cloudflare-os"
     ],
     "notRanked": [
       "DayuanJiang/PecoFence-plugins"
